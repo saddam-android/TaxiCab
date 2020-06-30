@@ -1,8 +1,8 @@
 <component name="libraryTable">
   <library name="Gradle: androidx.lifecycle:lifecycle-livedata:2.0.0@aar">
     <CLASSES>
-      <root url="jar://$USER_HOME$/.gradle/caches/transforms-2/files-2.1/6e17e513f23eb61b91034fe571fba44b/jars/classes.jar!/" />
-      <root url="file://$USER_HOME$/.gradle/caches/transforms-2/files-2.1/6e17e513f23eb61b91034fe571fba44b/res" />
+      <root url="jar://$USER_HOME$/.gradle/caches/transforms-2/files-2.1/364c17aceb523f0dc86af9297bd50a2a/jars/classes.jar!/" />
+      <root url="file://$USER_HOME$/.gradle/caches/transforms-2/files-2.1/364c17aceb523f0dc86af9297bd50a2a/res" />
     </CLASSES>
     <JAVADOC />
     <SOURCES>

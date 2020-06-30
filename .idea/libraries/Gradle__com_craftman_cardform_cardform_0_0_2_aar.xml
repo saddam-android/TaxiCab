@@ -1,11 +1,11 @@
 <component name="libraryTable">
   <library name="Gradle: com.craftman.cardform:cardform:0.0.2@aar">
     <ANNOTATIONS>
-      <root url="jar://$USER_HOME$/.gradle/caches/transforms-2/files-2.1/95925636e611fcba100d8643a40a052b/annotations.zip!/" />
+      <root url="jar://$USER_HOME$/.gradle/caches/transforms-2/files-2.1/d499925df9f11ef2b0fba44e9d889f60/annotations.zip!/" />
     </ANNOTATIONS>
     <CLASSES>
-      <root url="jar://$USER_HOME$/.gradle/caches/transforms-2/files-2.1/95925636e611fcba100d8643a40a052b/jars/classes.jar!/" />
-      <root url="file://$USER_HOME$/.gradle/caches/transforms-2/files-2.1/95925636e611fcba100d8643a40a052b/res" />
+      <root url="jar://$USER_HOME$/.gradle/caches/transforms-2/files-2.1/d499925df9f11ef2b0fba44e9d889f60/jars/classes.jar!/" />
+      <root url="file://$USER_HOME$/.gradle/caches/transforms-2/files-2.1/d499925df9f11ef2b0fba44e9d889f60/res" />
     </CLASSES>
     <JAVADOC />
     <SOURCES>
